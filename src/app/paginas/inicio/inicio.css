@@ -1,0 +1,100 @@
+.container {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+
+}
+
+.card {
+
+  width: 500px;
+
+  border: none;
+  border-radius: 25px;
+
+  background: rgba(255,255,255,0.15);
+
+  backdrop-filter: blur(10px);
+
+  color: white;
+
+  padding: 30px;
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+}
+
+h1 {
+
+  text-align: center;
+  margin-bottom: 20px;
+
+  font-size: 40px;
+
+}
+
+.texto {
+
+  text-align: center;
+
+  color: rgba(255,255,255,0.8);
+
+  margin-bottom: 30px;
+
+}
+
+.input-group {
+
+  display: flex;
+  gap: 10px;
+
+}
+
+input {
+
+  flex: 1;
+
+  border-radius: 10px !important;
+
+  border: none;
+
+  padding: 12px;
+
+}
+
+button {
+
+  border-radius: 10px !important;
+
+  padding: 12px 20px;
+
+}
+
+.resultado {
+
+  text-align: center;
+
+  margin-top: 30px;
+
+}
+
+.temperatura {
+
+  font-size: 70px;
+
+  font-weight: bold;
+
+  margin: 20px 0;
+
+}
+
+.info {
+
+  font-size: 18px;
+
+  color: rgba(255,255,255,0.9);
+
+}

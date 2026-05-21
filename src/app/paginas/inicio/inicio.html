@@ -1,0 +1,58 @@
+<div class="container">
+
+  <div class="card">
+
+    <h1>
+      ☁ Sistema de Clima
+    </h1>
+
+    <p class="texto">
+
+      Consulte informações climáticas em tempo real
+      de qualquer cidade utilizando a API Open-Meteo.
+
+    </p>
+
+    <div class="input-group">
+
+      <input
+        #campoCidade
+        type="text"
+        class="form-control"
+        placeholder="Digite uma cidade">
+
+      <button
+        type="button"
+        class="btn btn-primary"
+        (click)="buscar(campoCidade.value)">
+
+        Buscar
+
+      </button>
+
+    </div>
+
+    <div *ngIf="clima" class="resultado">
+
+      <h2>
+        📍 {{ nomeCidade }}
+      </h2>
+
+      <div class="temperatura">
+
+        {{ clima.temperature }}°C
+
+      </div>
+
+      <div class="info">
+
+        🌬 Velocidade do vento:
+        {{ clima.windspeed }} km/h
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
